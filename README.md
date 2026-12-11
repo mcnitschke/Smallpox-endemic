@@ -28,7 +28,7 @@ The model is coded in Fortran (`End_1.f90`) and consists of the following main c
   
 ε (line 128) - Weighting parameter allowing movement between patches without established connections in baseline connectivity matrix.
 
-a, b (line 135) - Found in the definition of μ, controls the average frequency of inter-group interactions for trade (a per year) and ceremony (b per 2 years).
+a, b (line 135) - In the definition of μ, controls the average frequency of inter-group interactions for trade (a per year) and ceremony (b per 2 years).
 
 ur (line 538) - Number of realisations.  Default set to 1000.
 
