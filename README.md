@@ -24,10 +24,10 @@ The model is coded in Fortran (`End_1.f90`) and consists of the following main c
 
 ## Adjusting parameters
 
--λ - adjust on line 125.
--ε - adjust on line 128.
--a, b - adjust on line 135 (in the definition of μ).
--ur - number of realisations adjust on line 538.
+- 'λ' - adjust on line 125.
+-'ε' - adjust on line 128.
+-'a, b' - adjust on line 135 (in the definition of μ).
+-'ur' - number of realisations adjust on line 538.
 
 ## Model output
 
