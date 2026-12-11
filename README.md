@@ -23,7 +23,12 @@ The model is coded in Fortran (`End_1.f90`) and consists of the following main c
 - `Pref.txt` – A vector of additional destination-patch preferences.
 
 ## Adjusting parameters
-&lambda
+
+λ - adjust on line 125
+ε - adjust on line 128
+a, b - adjust on line 135 (in the definition of μ)
+ur - number of realisations adjust on line 538
+
 ## Model output
 
 Each realisation records the daily number of exposed and infectious individuals and cumulative disease-induced deaths within each patch. 
