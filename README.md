@@ -16,18 +16,21 @@ The model is coded in Fortran (`End_1.f90`) and consists of the following main c
 
 ## Additional data required
 
-- `Q.txt` – A 592 × 592 matrix of estimated directional movement probabilities between patches.
-- `Area.txt` – A vector containing the area of each patch.
-- `Populations.txt` – A vector of estimated pre-colonial populations for each patch.
-- `Coord.txt` – A matrix containing the longitude and latitude of each patch.
-- `Pref.txt` – A vector of additional destination-patch preferences.
+- Q.txt – A 592 × 592 matrix of estimated directional movement probabilities between patches.
+- Area.txt – A vector containing the area of each patch.
+- Populations.txt – A vector of estimated pre-colonial populations for each patch.
+- Coord.txt – A matrix containing the longitude and latitude of each patch.
+- Pref.txt – A vector of additional destination-patch preferences.
 
 ## Adjusting parameters
 
-- 'λ' - adjust on line 125.
--'ε' - adjust on line 128.
--'a, b' - adjust on line 135 (in the definition of μ).
--'ur' - number of realisations adjust on line 538.
+λ - adjust on line 125
+  
+ε - adjust on line 128
+
+a, b - adjust on line 135 (in the definition of μ)
+
+ur - number of realisations adjust on line 538
 
 ## Model output
 
