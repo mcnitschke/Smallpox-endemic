@@ -24,13 +24,15 @@ The model is coded in Fortran (`End_1.f90`) and consists of the following main c
 
 ## Adjusting parameters
 
-λ - adjust on line 125
+λ (line 125) - Distance-decay parameter controlling the reduction in movement probability with increasing distance. 
   
-ε - adjust on line 128
+ε (line 128) - Weighting parameter allowing movement between patches without established connections in baseline connectivity matrix.
 
-a, b - adjust on line 135 (in the definition of μ)
+a, b (line 135) - Found in the definition of μ, controls the average frequency of inter-group interactions for trade (a per year) and ceremony (b per 2 years).
 
-ur - number of realisations adjust on line 538
+ur (line 538) - Number of realisations.  Default set to 1000.
+
+L (line 538) - Maximum simulation duration in days.  Default set to 25,000 days.
 
 ## Model output
 
