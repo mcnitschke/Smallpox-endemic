@@ -1,18 +1,3 @@
-! Uses mathematically exact binomial, multinomial and Poisson distributions,
-!
-! Input files: Q.txt (m x m), Area.txt (m values), Populations.txt (m values),
-!              Coord.txt (m x 2, longitude then latitude), Pref.txt (m values).
-! The Area.txt value count defines m. Files are headerless, numeric ASCII;
-! Q and Coord have one patch per row. Vectors can be rows or columns.
-! Compile: gfortran -O3 -march=native -fopenmp -fwrapv -ffree-line-length-none End_fortran_text.f90 -o End_fortran_text
-! Run:     ./End_fortran_text Q.txt Area.txt Populations.txt Coord.txt Pref.txt 10 25000 10 20261012 scalar
-!          file1 file2 file3 file4 file5 [NR L threads seed tau_mode]
-! Per-realisation .bin files are created temporarily, then archived losslessly
-! into a single realisations.tar.gz file. Original .bin structure is retained
-! inside the archive for compatibility with earlier results.
-!
-! CAUTION: 'scalar' and 'column' reflect two different uploaded/library
-! versions of MATLAB adaptive_tau. They are NOT equivalent models.
 module ndr_port
   use, intrinsic :: iso_fortran_env, only: real64, real32, int32, int64
   use, intrinsic :: ieee_arithmetic, only: ieee_is_finite
