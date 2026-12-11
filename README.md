@@ -22,6 +22,8 @@ The model is coded in Fortran (`End_1.f90`) and consists of the following main c
 - `Coord.txt` – A matrix containing the longitude and latitude of each patch.
 - `Pref.txt` – A vector of additional destination-patch preferences.
 
+## Adjusting parameters
+&lambda
 ## Model output
 
-Each realisation records the daily number of exposed and infectious individuals and cumulative disease-induced deaths within each patch. Individual binary output files are compressed into a single archive (`realisations.tar.gz`) for subsequent extraction and analysis.
+Each realisation records the daily number of exposed and infectious individuals and cumulative disease-induced deaths within each patch. 
